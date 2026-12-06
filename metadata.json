@@ -1,0 +1,5 @@
+{
+  "name": "larp-runtime-workbench",
+  "description": "Web-migrated configuration, PE binary inspector, replacement shader explorer, and crash diagnostic workbench for the larp Xbox Series compatibility layer (dyamn1x/larp-nvidia).",
+  "requestFramePermissions": []
+}
